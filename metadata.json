@@ -1,0 +1,6 @@
+{
+  "name": "Solar-Lunar Optical & Tilt Pinpoint Simulation",
+  "description": "Interactive 3D astronomical simulation of Sun-Earth-Moon orbital mechanics, real-time umbra/penumbra eclipses, red laser optical raytracing, apparent lunar parallactic tilt, and global position pinpoint solving.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
